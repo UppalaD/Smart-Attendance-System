@@ -124,11 +124,10 @@ Contributions are welcome!
 This project is licensed under the **MIT License**.
 See the LICENSE file for details.
 
-## Contact
+##Contact
+For any inquiries or feedback, please contact us at:
 
-For suggestions or collaboration:
-
-* **Email:** malithhanchapola1@gmail.com
-* **GitHub:** https://github.com/Malithhanchapola
+Email: erandidahanayaka@gmail.com
+GitHub https://github.com/UppalaD
 
 
